@@ -39,4 +39,5 @@ public class AppGamesApplication {
     }
 }
 ```
-<img width="1920" height="1080" alt="sd" src="https://github.com/user-attachments/assets/a2917b94-4da0-4ad0-aaac-5ccbc892ecf8" />
+<img width="1920" height="1080" alt="ent" src="https://github.com/user-attachments/assets/1b35158f-033f-4825-8dc2-15bb0c79efbb" />
+
