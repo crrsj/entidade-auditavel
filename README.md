@@ -1,4 +1,4 @@
-# 🛡️ Entidade Auditável — Spring Data JPA Auditing
+# 🛡️ Entidade Auditável: Spring Data JPA Auditing
 
 API REST desenvolvida com Spring Boot demonstrando a implementação de **auditoria automática de datas** (`dataCriacao` e `atualizadoEm`) nas entidades utilizando **Spring Data JPA Auditing**.
 
